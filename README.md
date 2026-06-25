@@ -32,7 +32,7 @@ I'm a Master of IT student focused on **cloud infrastructure, DevOps, and site r
 
 | Project | What it shows | Stack |
 |---|---|---|
-| **[ourcafe-backend](https://github.com/HongyuanE/ourcafe-backend)** 🚧 | Cloud backend for my Unity game — serverless leaderboard, IaC, secretless CI/CD; growing into an AI-NPC companion service | AWS Lambda · DynamoDB · Terraform · GitHub Actions (OIDC) · Docker · Python |
+| **[ourcafe-backend](https://github.com/HongyuanE/ourcafe-backend)** 🟢 **Live** | Cloud backend for my Unity game — a **[live](https://v5o7z543fh.execute-api.ap-southeast-2.amazonaws.com/leaderboard)** serverless leaderboard (API Gateway · Lambda · DynamoDB), defined in Terraform and shipped by a secretless CI/CD pipeline | AWS · Terraform · GitHub Actions (OIDC) · Python |
 | **[SpaceSmasher](https://github.com/HongyuanE/SpaceSmasher)** ✅ | A complete, cross-platform game I built, documented & released end-to-end | Unity · C# |
 
 <sub>⏳ = in progress · I'm building these in the open — check back as they land.</sub>
